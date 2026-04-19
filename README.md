@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi I'm Mohamed A Eljhany 👋
 
-<!--
-**mohamedel-jhany/mohamedel-jhany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Backend Developer | 📈 Media Buyer | 🎓 CS Student 2027
 
-Here are some ideas to get you started:
+I bridge the gap between building robust backend systems and driving business growth through data-driven marketing. Currently focusing on mastering the Python ecosystem and scaling Meta Ads.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech Stack & Skills
+
+- **Backend:** Python | Django | FastAPI | SQL
+- **Marketing:** Media Buying | Meta Ads (FB & IG) | B2B Outreach
+
+### 🚀 Current Projects
+- **GEO SaaS Platform:** Team Leader & Backend Lead for a B2B Generative Engine Optimization project.
+- **Backend Learning:** Building scalable APIs and exploring database optimization.
+
+---
+
+### 📫 Connect with me:
+- **LinkedIn:** [www.linkedin.com/in/mohamed-eljhany](https://linkedin.com/in/mohamed-eljhany)
+- **Email:** mohamedeljhany40@gmail.com
+
+---
+*"Code to build, Market to grow."*
