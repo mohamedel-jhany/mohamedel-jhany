@@ -1,6 +1,6 @@
 # Hi I'm Mohamed A Eljhany 👋
 
-### 👨‍💻 Backend Developer | 📈 Media Buyer | 🎓 CS Student 2027
+### 👨‍💻 Backend Developer | 🎓 CS Student 2027
 
 I bridge the gap between building robust backend systems and driving business growth through data-driven marketing. Currently focusing on mastering the Python ecosystem and scaling Meta Ads.
 
